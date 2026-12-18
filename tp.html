@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TP / Exercices — Dorian JACQUES</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  
+</head>
+<body>
+  <div class="cursor-glow" id="cursorGlow"></div>
+  <div class="bg-grid"></div>
+
+  <header class="site-header">
+    <nav class="nav-container" aria-label="Navigation principale">
+      <a href="index.html" class="logo">
+        <span class="logo-mark">◆</span> DORIAN <span class="gold-text">JACQUES</span>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="Ouvrir le menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html" class="">Accueil</a></li>
+        <li><a href="apropos.html" class="">À propos</a></li>
+        <li><a href="competences.html" class="">Compétences</a></li>
+        <li><a href="tp.html" class="active">TP / Exo</a></li>
+        <li><a href="e5.html" class="nav-pill ">Épreuve E5</a></li>
+        <li><a href="e6.html" class="nav-pill ">Épreuve E6</a></li>
+        <li><a href="stages.html" class="">Stages</a></li>
+        <li><a href="veille.html" class="">Veille</a></li>
+        <li><a href="cv.html" class="">CV</a></li>
+        <li><a href="contact.html" class="">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+<section class="page-hero">
+  <div class="container">
+    <span class="eyebrow">Travaux Pratiques · Exécution &amp; Code en direct</span>
+    <h1>Exercices &amp; <span class="gold-italic">TP</span></h1>
+    <p class="hero-subtitle" style="margin: 0.75rem 0 0;">Testez et exécutez directement tous les exercices sur cette page dans les 3 langages : <strong>PHP</strong>, <strong>C++</strong> et <strong>Algorithmique</strong>.</p>
+  </div>
+</section>
+
+<section class="section" style="padding-top: 2rem;">
+  <div class="container">
+    <div style="display: flex; gap: 0.75rem; flex-wrap: wrap; margin-bottom: 2rem;">
+      <button class="btn btn-gold filter-btn" data-filter="all">Tout (25)</button>
+      <button class="btn btn-outline filter-btn" data-filter="php">PHP (9)</button>
+      <button class="btn btn-outline filter-btn" data-filter="cpp">C++ (8)</button>
+      <button class="btn btn-outline filter-btn" data-filter="algo">Algorithmique (8)</button>
+    </div>
+
+    <div class="grid-3" id="exoGrid">
+        <div class="luxury-card exo-card" data-cat="php">
+          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.75rem;">
+            <span class="tag">PHP</span>
+          </div>
+          <h3>Salaire</h3>
+          <p class="muted" style="margin-bottom: 1.25rem;">Calcul de salaire net / brut et primes.</p>
+          <div style="display: flex; gap: 0.75rem; align-items: center; flex-wrap: wrap;">
+            <button type="button" class="btn btn-gold" style="padding: 0.45rem 1.1rem; font-size: 0.8rem;" onclick="openRunner('salaire', 'php', 'Salaire')">&#9654; Exécuter</button>
+            <button type="button" class="btn btn-outline" style="padding: 0.45rem 1.1rem; font-size: 0.8rem;" onclick="openCode(0, 'php', 'Salaire', 'exercices/php/salaire.php')">&lt;/&gt; Code source</button>
+          </div>
+        </div>
+        <div class="luxury-card exo-card" data-cat="php">
+          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.75rem;">
+            <span class="tag">PHP</span>
+          </div>
+          <h3>Rectangle</h3>
+          <p class="muted" style="margin-bottom: 1.25rem;">Calcul du périmètre et de la surface d'un rectangle.</p>
+          <div style="display: flex; gap: 0.75rem; align-items: center; flex-wrap: wrap;">
+            <button type="button" class="btn btn-gold" style="padding: 0.45rem 1.1rem; font-size: 0.8rem;" onclick="openRunner('rectangle', 'php', 'Rectangle')">&#9654; Exécuter</button>
+            <button type="button" class="btn btn-outline" style="padding: 0.45rem 1.1rem; font-size: 0.8rem;" onclick="openCode(1, 'php', 'Rectangle', 'exercices/php/rectangle.php')">&lt;/&gt; Code source</button>
+          </div>
+        </div>
+        <div class="luxury-card exo-card" data-cat="php">
+          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.75rem;">
+            <span class="tag">PHP</span>
+          </div>
+          <h3>Prix TTC / TVA</h3>
+          <p class="muted" style="margin-bottom: 1.25rem;">Calcul de prix HT, TVA et TTC.</p>
+          <div style="display: flex; gap: 0.75rem; align-items: center; flex-wrap: wrap;">
+            <button type="button" class="btn btn-gold" style="padding: 0.45rem 1.1rem; font-size: 0.8rem;" onclick="openRunner('prix', 'php', 'Prix TTC / TVA')">&#9654; Exécuter</button>
+            <button type="button" class="btn btn-outline" style="padding: 0.45rem 1.1rem; font-size: 0.8rem;" onclick="openCode(2, 'php', 'Prix TTC / TVA', 'exercices/php/prix.php')">&lt;/&gt; Code source</button>
+          </div>
+        </div>
+        <div class="luxury-card exo-card" data-cat="php">
+          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.75rem;">
+            <span class="tag">PHP</span>
+          </div>
+          <h3>Pair / Impair</h3>
+          <p class="muted" style="margin-bottom: 1.25rem;">Test de parité d'un nombre entier.</p>
+          <div style="display: flex; gap: 0.75rem; align-items: center; flex-wrap: wrap;">
+            <button type="button" class="btn btn-gold" style="padding: 0.45rem 1.1rem; font-size: 0.8rem;" onclick="openRunner('pair_impair', 'php', 'Pair / Impair')">&#9654; Exécuter</button>
+            <button type="button" class="btn btn-outline" style="padding: 0.45rem 1.1rem; font-size: 0.8rem;" onclick="openCode(3, 'php', 'Pair / Impair', 'exercices/php/pair_impair.php')">&lt;/&gt; Code source</button>
+          </div>
+        </div>
+        <div class="luxury-card exo-card" data-cat="php">
+          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.75rem;">
+            <span class="tag">PHP</span>
+          </div>
+          <h3>Occurrences</h3>
+          <p class="muted" style="margin-bottom: 1.25rem;">Comptage d'occurrences dans une chaîne.</p>
+          <div style="display: flex; gap: 0.75rem; align-items: center; flex-wrap: wrap;">
+            <button type="button" class="btn btn-gold" style="padding: 0.45rem 1.1rem; font-size: 0.8rem;" onclick="openRunner('occurence', 'php', 'Occurrences')">&#9654; Exécuter</button>
+            <button type="button" class="btn btn-outline" style="padding: 0.45rem 1.1rem; font-size: 0.8rem;" onclick="openCode(4, 'php', 'Occurrences', 'exercices/php/occurence.php')">&lt;/&gt; Code source</button>
+          </div>
+        </div>
+        <div class="luxury-card exo-card" data-cat="php">
+          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.75rem;">
+            <span class="tag">PHP</span>
+          </div>
+          <h3>Moyenne</h3>
+          <p class="muted" style="margin-bottom: 1.25rem;">Calcul de moyenne de notes avec mention.</p>
+          <div style="display: flex; gap: 0.75rem; align-items: center; flex-wrap: wrap;">
+            <button type="button" class="btn btn-gold" style="padding: 0.45rem 1.1rem; font-size: 0.8rem;" onclick="openRunner('moyenne', 'php', 'Moyenne')">&#9654; Exécuter</button>
+            <button type="button" class="btn btn-outline" style="padding: 0.45rem 1.1rem; font-size: 0.8rem;" onclick="openCode(5, 'php', 'Moyenne', 'exercices/php/moyenne.php')">&lt;/&gt; Code source</button>
+          </div>
+        </div>
+        <div class="luxury-card exo-card" data-cat="php">
+          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.75rem;">
+            <span class="tag">PHP</span>
+          </div>
+          <h3>Le Temps</h3>
+          <p class="muted" style="margin-bottom: 1.25rem;">Conversion de secondes en h / min / s.</p>
+          <div style="display: flex; gap: 0.75rem; align-items: center; flex-wrap: wrap;">
+            <button type="button" class="btn btn-gold" style="padding: 0.45rem 1.1rem; font-size: 0.8rem;" onclick="openRunner('temps', 'php', 'Le Temps')">&#9654; Exécuter</button>
+            <button type="button" class="btn btn-outline" style="padding: 0.45rem 1.1rem; font-size: 0.8rem;" onclick="openCode(6, 'php', 'Le Temps', 'exercices/php/Le_temps.php')">&lt;/&gt; Code source</button>
+          </div>
+        </div>
+        <div class="luxury-card exo-card" data-cat="php">
+          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.75rem;">
+            <span class="tag">PHP</span>
+          </div>
+          <h3>Équation 1er degré</h3>
+          <p class="muted" style="margin-bottom: 1.25rem;">Résolution de ax + b = 0.</p>
+          <div style="display: flex; gap: 0.75rem; align-items: center; flex-wrap: wrap;">
+            <button type="button" class="btn btn-gold" style="padding: 0.45rem 1.1rem; font-size: 0.8rem;" onclick="openRunner('eq1', 'php', 'Équation 1er degré')">&#9654; Exécuter</button>
+            <button type="button" class="btn btn-outline" style="padding: 0.45rem 1.1rem; font-size: 0.8rem;" onclick="openCode(7, 'php', 'Équation 1er degré', 'exercices/php/equation.php')">&lt;/&gt; Code source</button>
+          </div>
+        </div>
+        <div class="luxury-card exo-card" data-cat="php">
+          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.75rem;">
+            <span class="tag">PHP</span>
+          </div>
+          <h3>Équation 2nd degré</h3>
+          <p class="muted" style="margin-bottom: 1.25rem;">Résolution via discriminant Delta.</p>
+          <div style="display: flex; gap: 0.75rem; align-items: center; flex-wrap: wrap;">
+            <button type="button" class="btn btn-gold" style="padding: 0.45rem 1.1rem; font-size: 0.8rem;" onclick="openRunner('eq2', 'php', 'Équation 2nd degré')">&#9654; Exécuter</button>
+            <button type="button" class="btn btn-outline" style="padding: 0.45rem 1.1rem; font-size: 0.8rem;" onclick="openCode(8, 'php', 'Équation 2nd degré', 'exercices/php/equation2.php')">&lt;/&gt; Code source</button>
+          </div>
+        </div>
+        <div class="luxury-card exo-card" data-cat="cpp">
+          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.75rem;">
+            <span class="tag">CPP</span>
+          </div>
+          <h3>Table de multiplication</h3>
+          <p class="muted" style="margin-bottom: 1.25rem;">Affichage d'une table de multiplication.</p>
+          <div style="display: flex; gap: 0.75rem; align-items: center; flex-wrap: wrap;">
+            <button type="button" class="btn btn-gold" style="padding: 0.45rem 1.1rem; font-size: 0.8rem;" onclick="openRunner('table', 'cpp', 'Table de multiplication')">&#9654; Exécuter</button>
+            <button type="button" class="btn btn-outline" style="padding: 0.45rem 1.1rem; font-size: 0.8rem;" onclick="openCode(9, 'cpp', 'Table de multiplication', 'exercices/cpp/table.cpp')">&lt;/&gt; Code source</button>
+          </div>
+        </div>
+        <div class="luxury-card exo-card" data-cat="cpp">
+          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.75rem;">
+            <span class="tag">CPP</span>
+          </div>
+          <h3>Prix</h3>
+          <p class="muted" style="margin-bottom: 1.25rem;">Calcul de prix avec remises / TVA.</p>
+          <div style="display: flex; gap: 0.75rem; align-items: center; flex-wrap: wrap;">
+            <button type="button" class="btn btn-gold" style="padding: 0.45rem 1.1rem; font-size: 0.8rem;" onclick="openRunner('prix', 'cpp', 'Prix')">&#9654; Exécuter</button>
+            <button type="button" class="btn btn-outline" style="padding: 0.45rem 1.1rem; font-size: 0.8rem;" onclick="openCode(10, 'cpp', 'Prix', 'exercices/cpp/prix.cpp')">&lt;/&gt; Code source</button>
+          </div>
+        </div>
+        <div class="luxury-card exo-card" data-cat="cpp">
+          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.75rem;">
+            <span class="tag">CPP</span>
+          </div>
+          <h3>Pair / Impair</h3>
+          <p class="muted" style="margin-bottom: 1.25rem;">Vérification de parité.</p>
+          <div style="display: flex; gap: 0.75rem; align-items: center; flex-wrap: wrap;">
+            <button type="button" class="btn btn-gold" style="padding: 0.45rem 1.1rem; font-size: 0.8rem;" onclick="openRunner('pair_impair', 'cpp', 'Pair / Impair')">&#9654; Exécuter</button>
+            <button type="button" class="btn btn-outline" style="padding: 0.45rem 1.1rem; font-size: 0.8rem;" onclick="openCode(11, 'cpp', 'Pair / Impair', 'exercices/cpp/pair_impair.cpp')">&lt;/&gt; Code source</button>
+          </div>
+        </div>
+        <div class="luxury-card exo-card" data-cat="cpp">
+          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.75rem;">
+            <span class="tag">CPP</span>
+          </div>
+          <h3>Nombres pairs</h3>
+          <p class="muted" style="margin-bottom: 1.25rem;">Affichage des nombres pairs d'un intervalle.</p>
+          <div style="display: flex; gap: 0.75rem; align-items: center; flex-wrap: wrap;">
+            <button type="button" class="btn btn-gold" style="padding: 0.45rem 1.1rem; font-size: 0.8rem;" onclick="openRunner('nombres_pairs', 'cpp', 'Nombres pairs')">&#9654; Exécuter</button>
+            <button type="button" class="btn btn-outline" style="padding: 0.45rem 1.1rem; font-size: 0.8rem;" onclick="openCode(12, 'cpp', 'Nombres pairs', 'exercices/cpp/nombres_pairs.cpp')">&lt;/&gt; Code source</button>
+          </div>
+        </div>
+        <div class="luxury-card exo-card" data-cat="cpp">
+          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.75rem;">
+            <span class="tag">CPP</span>
+          </div>
+          <h3>Moyenne</h3>
+          <p class="muted" style="margin-bottom: 1.25rem;">Calcul de moyenne de notes.</p>
+          <div style="display: flex; gap: 0.75rem; align-items: center; flex-wrap: wrap;">
+            <button type="button" class="btn btn-gold" style="padding: 0.45rem 1.1rem; font-size: 0.8rem;" onclick="openRunner('moyenne', 'cpp', 'Moyenne')">&#9654; Exécuter</button>
+            <button type="button" class="btn btn-outline" style="padding: 0.45rem 1.1rem; font-size: 0.8rem;" onclick="openCode(13, 'cpp', 'Moyenne', 'exercices/cpp/moyenne.cpp')">&lt;/&gt; Code source</button>
+          </div>
+        </div>
+        <div class="luxury-card exo-card" data-cat="cpp">
+          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.75rem;">
+            <span class="tag">CPP</span>
+          </div>
+          <h3>Équation 1er degré</h3>
+          <p class="muted" style="margin-bottom: 1.25rem;">Résolution de ax + b = 0.</p>
+          <div style="display: flex; gap: 0.75rem; align-items: center; flex-wrap: wrap;">
+            <button type="button" class="btn btn-gold" style="padding: 0.45rem 1.1rem; font-size: 0.8rem;" onclick="openRunner('eq1', 'cpp', 'Équation 1er degré')">&#9654; Exécuter</button>
+            <button type="button" class="btn btn-outline" style="padding: 0.45rem 1.1rem; font-size: 0.8rem;" onclick="openCode(14, 'cpp', 'Équation 1er degré', 'exercices/cpp/equation1.cpp')">&lt;/&gt; Code source</button>
+          </div>
+        </div>
+        <div class="luxury-card exo-card" data-cat="cpp">
+          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.75rem;">
+            <span class="tag">CPP</span>
+          </div>
+          <h3>Équation 2nd degré</h3>
+          <p class="muted" style="margin-bottom: 1.25rem;">Résolution quadratique via Delta.</p>
+          <div style="display: flex; gap: 0.75rem; align-items: center; flex-wrap: wrap;">
+            <button type="button" class="btn btn-gold" style="padding: 0.45rem 1.1rem; font-size: 0.8rem;" onclick="openRunner('eq2', 'cpp', 'Équation 2nd degré')">&#9654; Exécuter</button>
+            <button type="button" class="btn btn-outline" style="padding: 0.45rem 1.1rem; font-size: 0.8rem;" onclick="openCode(15, 'cpp', 'Équation 2nd degré', 'exercices/cpp/equation2.cpp')">&lt;/&gt; Code source</button>
+          </div>
+        </div>
+        <div class="luxury-card exo-card" data-cat="cpp">
+          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.75rem;">
+            <span class="tag">CPP</span>
+          </div>
+          <h3>Diviseurs</h3>
+          <p class="muted" style="margin-bottom: 1.25rem;">Recherche des diviseurs d'un entier.</p>
+          <div style="display: flex; gap: 0.75rem; align-items: center; flex-wrap: wrap;">
+            <button type="button" class="btn btn-gold" style="padding: 0.45rem 1.1rem; font-size: 0.8rem;" onclick="openRunner('diviseurs', 'cpp', 'Diviseurs')">&#9654; Exécuter</button>
+            <button type="button" class="btn btn-outline" style="padding: 0.45rem 1.1rem; font-size: 0.8rem;" onclick="openCode(16, 'cpp', 'Diviseurs', 'exercices/cpp/diviseurs.cpp')">&lt;/&gt; Code source</button>
+          </div>
+        </div>
+        <div class="luxury-card exo-card" data-cat="algo">
+          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.75rem;">
+            <span class="tag">ALGO</span>
+          </div>
+          <h3>Table</h3>
+          <p class="muted" style="margin-bottom: 1.25rem;">Algorithme de table de multiplication.</p>
+          <div style="display: flex; gap: 0.75rem; align-items: center; flex-wrap: wrap;">
+            <button type="button" class="btn btn-gold" style="padding: 0.45rem 1.1rem; font-size: 0.8rem;" onclick="openRunner('table', 'algo', 'Table')">&#9654; Exécuter</button>
+            <button type="button" class="btn btn-outline" style="padding: 0.45rem 1.1rem; font-size: 0.8rem;" onclick="openCode(17, 'algo', 'Table', 'exercices/algo/table.txt')">&lt;/&gt; Code source</button>
+          </div>
+        </div>
+        <div class="luxury-card exo-card" data-cat="algo">
+          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.75rem;">
+            <span class="tag">ALGO</span>
+          </div>
+          <h3>Prix</h3>
+          <p class="muted" style="margin-bottom: 1.25rem;">Algorithme de calcul de prix TTC.</p>
+          <div style="display: flex; gap: 0.75rem; align-items: center; flex-wrap: wrap;">
+            <button type="button" class="btn btn-gold" style="padding: 0.45rem 1.1rem; font-size: 0.8rem;" onclick="openRunner('prix', 'algo', 'Prix')">&#9654; Exécuter</button>
+            <button type="button" class="btn btn-outline" style="padding: 0.45rem 1.1rem; font-size: 0.8rem;" onclick="openCode(18, 'algo', 'Prix', 'exercices/algo/prix.txt')">&lt;/&gt; Code source</button>
+          </div>
+        </div>
+        <div class="luxury-card exo-card" data-cat="algo">
+          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.75rem;">
+            <span class="tag">ALGO</span>
+          </div>
+          <h3>Pair / Impair</h3>
+          <p class="muted" style="margin-bottom: 1.25rem;">Algorithme de test de parité.</p>
+          <div style="display: flex; gap: 0.75rem; align-items: center; flex-wrap: wrap;">
+            <button type="button" class="btn btn-gold" style="padding: 0.45rem 1.1rem; font-size: 0.8rem;" onclick="openRunner('pair_impair', 'algo', 'Pair / Impair')">&#9654; Exécuter</button>
+            <button type="button" class="btn btn-outline" style="padding: 0.45rem 1.1rem; font-size: 0.8rem;" onclick="openCode(19, 'algo', 'Pair / Impair', 'exercices/algo/pair_impair.txt')">&lt;/&gt; Code source</button>
+          </div>
+        </div>
+        <div class="luxury-card exo-card" data-cat="algo">
+          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.75rem;">
+            <span class="tag">ALGO</span>
+          </div>
+          <h3>Occurrences</h3>
+          <p class="muted" style="margin-bottom: 1.25rem;">Algorithme de comptage d'occurrences.</p>
+          <div style="display: flex; gap: 0.75rem; align-items: center; flex-wrap: wrap;">
+            <button type="button" class="btn btn-gold" style="padding: 0.45rem 1.1rem; font-size: 0.8rem;" onclick="openRunner('occurence', 'algo', 'Occurrences')">&#9654; Exécuter</button>
+            <button type="button" class="btn btn-outline" style="padding: 0.45rem 1.1rem; font-size: 0.8rem;" onclick="openCode(20, 'algo', 'Occurrences', 'exercices/algo/occurence.txt')">&lt;/&gt; Code source</button>
+          </div>
+        </div>
+        <div class="luxury-card exo-card" data-cat="algo">
+          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.75rem;">
+            <span class="tag">ALGO</span>
+          </div>
+          <h3>Moyenne</h3>
+          <p class="muted" style="margin-bottom: 1.25rem;">Algorithme de calcul de moyenne.</p>
+          <div style="display: flex; gap: 0.75rem; align-items: center; flex-wrap: wrap;">
+            <button type="button" class="btn btn-gold" style="padding: 0.45rem 1.1rem; font-size: 0.8rem;" onclick="openRunner('moyenne', 'algo', 'Moyenne')">&#9654; Exécuter</button>
+            <button type="button" class="btn btn-outline" style="padding: 0.45rem 1.1rem; font-size: 0.8rem;" onclick="openCode(21, 'algo', 'Moyenne', 'exercices/algo/moyenne.txt')">&lt;/&gt; Code source</button>
+          </div>
+        </div>
+        <div class="luxury-card exo-card" data-cat="algo">
+          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.75rem;">
+            <span class="tag">ALGO</span>
+          </div>
+          <h3>Équation 1er degré</h3>
+          <p class="muted" style="margin-bottom: 1.25rem;">Algorithme de résolution ax + b = 0.</p>
+          <div style="display: flex; gap: 0.75rem; align-items: center; flex-wrap: wrap;">
+            <button type="button" class="btn btn-gold" style="padding: 0.45rem 1.1rem; font-size: 0.8rem;" onclick="openRunner('eq1', 'algo', 'Équation 1er degré')">&#9654; Exécuter</button>
+            <button type="button" class="btn btn-outline" style="padding: 0.45rem 1.1rem; font-size: 0.8rem;" onclick="openCode(22, 'algo', 'Équation 1er degré', 'exercices/algo/equation1.txt')">&lt;/&gt; Code source</button>
+          </div>
+        </div>
+        <div class="luxury-card exo-card" data-cat="algo">
+          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.75rem;">
+            <span class="tag">ALGO</span>
+          </div>
+          <h3>Équation 2nd degré</h3>
+          <p class="muted" style="margin-bottom: 1.25rem;">Algorithme de résolution avec Delta.</p>
+          <div style="display: flex; gap: 0.75rem; align-items: center; flex-wrap: wrap;">
+            <button type="button" class="btn btn-gold" style="padding: 0.45rem 1.1rem; font-size: 0.8rem;" onclick="openRunner('eq2', 'algo', 'Équation 2nd degré')">&#9654; Exécuter</button>
+            <button type="button" class="btn btn-outline" style="padding: 0.45rem 1.1rem; font-size: 0.8rem;" onclick="openCode(23, 'algo', 'Équation 2nd degré', 'exercices/algo/equation2.txt')">&lt;/&gt; Code source</button>
+          </div>
+        </div>
+        <div class="luxury-card exo-card" data-cat="algo">
+          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.75rem;">
+            <span class="tag">ALGO</span>
+          </div>
+          <h3>Diviseurs</h3>
+          <p class="muted" style="margin-bottom: 1.25rem;">Algorithme de recherche de diviseurs.</p>
+          <div style="display: flex; gap: 0.75rem; align-items: center; flex-wrap: wrap;">
+            <button type="button" class="btn btn-gold" style="padding: 0.45rem 1.1rem; font-size: 0.8rem;" onclick="openRunner('diviseurs', 'algo', 'Diviseurs')">&#9654; Exécuter</button>
+            <button type="button" class="btn btn-outline" style="padding: 0.45rem 1.1rem; font-size: 0.8rem;" onclick="openCode(24, 'algo', 'Diviseurs', 'exercices/algo/diviseurs.txt')">&lt;/&gt; Code source</button>
+          </div>
+        </div>
+    </div>
+  </div>
+</section>
+
+<div id="runnerModal" style="display:none; position:fixed; inset:0; background:rgba(0,0,0,0.78); backdrop-filter:blur(8px); z-index:999; align-items:center; justify-content:center; padding:1rem;">
+  <div class="editorial-card" style="width:100%; max-width:620px; position:relative; max-height:90vh; overflow-y:auto;">
+    <button type="button" onclick="closeRunner()" style="position:absolute; top:1.25rem; right:1.25rem; background:none; border:none; color:var(--gold-light); font-size:1.4rem; cursor:pointer;">&times;</button>
+    <span class="eyebrow" id="runnerLang">PHP</span>
+    <h2 id="runnerTitle" style="margin-bottom: 1rem;">Exercice</h2>
+    <div id="runnerInputs" style="display:flex; flex-direction:column; gap:0.85rem; margin-bottom:1.25rem;"></div>
+    <button type="button" class="btn btn-gold" onclick="executeExercise()">&#9654; Lancer l'exécution</button>
+    <pre id="runnerOutput" style="margin-top:1.25rem; padding:1rem; border-radius:10px; background:#09090d; border:1px solid var(--border); color:#e4cfa3; font-family:monospace; font-size:0.9rem; white-space:pre-wrap; min-height:70px;">Cliquez sur « Lancer l'exécution » pour voir le résultat.</pre>
+  </div>
+</div>
+
+<div id="codeModal" style="display:none; position:fixed; inset:0; background:rgba(0,0,0,0.78); backdrop-filter:blur(8px); z-index:999; align-items:center; justify-content:center; padding:1rem;">
+  <div class="editorial-card" style="width:100%; max-width:780px; position:relative; max-height:90vh; display:flex; flex-direction:column;">
+    <button type="button" onclick="closeCode()" style="position:absolute; top:1.25rem; right:1.25rem; background:none; border:none; color:var(--gold-light); font-size:1.4rem; cursor:pointer;">&times;</button>
+    <span class="eyebrow" id="codeLang">CODE SOURCE</span>
+    <h2 id="codeTitle" style="margin-bottom: 0.25rem;">Exercice</h2>
+    <p class="muted" id="codeFilePath" style="font-size:0.82rem; margin-bottom: 1rem; font-family:monospace;"></p>
+    <div style="display:flex; gap:0.75rem; margin-bottom:0.85rem;">
+      <button type="button" class="btn btn-gold" id="copyCodeBtn" style="padding: 0.4rem 1rem; font-size: 0.78rem;" onclick="copySourceCode()">Copier le code</button>
+    </div>
+    <pre style="padding:1.1rem; border-radius:10px; background:#09090d; border:1px solid var(--border); color:#e4cfa3; font-family:monospace; font-size:0.86rem; line-height:1.5; white-space:pre; overflow:auto; max-height:58vh;"><code id="codeContent"></code></pre>
+  </div>
+</div>
+<style>
+.runner-input-group label { display:block; font-size:0.78rem; color:var(--muted); margin-bottom:0.25rem; text-transform:uppercase; letter-spacing:0.08em; }
+.runner-input-group input { width:100%; padding:0.65rem 0.9rem; border-radius:8px; border:1px solid var(--border); background:#0c0c10; color:var(--text); font-family:var(--sans); }
+.runner-input-group input:focus { outline:none; border-color:var(--gold); }
+</style>
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <p class="footer-brand">◆ Dorian <span class="gold-text">JACQUES</span></p>
+          <p class="footer-desc">
+            Étudiant en BTS SIO — Option <strong>SISR</strong> à MediaSchool IRIS (Paris 17e).
+            Administration des systèmes, infrastructures serveurs, réseaux &amp; cybersécurité.
+          </p>
+        </div>
+        <div class="footer-col">
+          <h4 class="footer-title">Navigation</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="apropos.html">À propos</a></li>
+            <li><a href="competences.html">Compétences</a></li>
+            <li><a href="tp.html">TP / Exercices</a></li>
+            <li><a href="e5.html">Épreuve E5</a></li>
+            <li><a href="e6.html">Épreuve E6</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4 class="footer-title">Parcours</h4>
+          <ul class="footer-links">
+            <li><a href="stages.html">Stages &amp; Alternance</a></li>
+            <li><a href="veille.html">Veille SISR</a></li>
+            <li><a href="cv.html">Curriculum Vitae</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4 class="footer-title">Contact &amp; Réseaux</h4>
+          <ul class="footer-links">
+            <li><a href="mailto:dorian.jacques@mediaschool.me">dorian.jacques@mediaschool.me</a></li>
+            <li><a href="https://github.com/Dorian-JACQUES" target="_blank" rel="noopener noreferrer">GitHub · Dorian-JACQUES</a></li>
+            <li><a href="https://www.linkedin.com/in/dorian-jacques-4210a6373/" target="_blank" rel="noopener noreferrer">LinkedIn · Dorian JACQUES</a></li>
+            <li><a href="assets/CV_JACQUES_DORIAN_BTS_SIO_SISR.pdf" download>Télécharger le CV (PDF)</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p class="footer-copy">&copy; 2026 — Dorian JACQUES · BTS SIO Option SISR · Promotion 2027 · SIO-1 A</p>
+        <a href="#top" class="footer-top-link" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;">Haut de page &uarr;</a>
+      </div>
+    </div>
+  </footer>
+  <script src="assets/js/main.js"></script>
+  <script>
+const sourceCodes = {"0": "<!DOCTYPE html>\r\n<html lang=\"en\">\r\n<head>\r\n    <meta charset=\"UTF-8\">\r\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\r\n    <title>salaire</title>\r\n</head>\r\n<body>\r\n    <center>\r\n        <h1> Exercice salaire </h1>\r\n\r\n        <form method=\"post\">\r\n        Heures par jour : <br>\r\n        <input type=\"text\" name=\"nbh\"><br>\r\n        Jours par tarif : <br>\r\n        <input type=\"text\" name=\"nbj\"><br>\r\n        Tarif  Horaire : <br>\r\n        <input type=\"text\" name=\"th\"><br>\r\n        bénifice mensuel : <br>\r\n        <input type=\"text\" name=\"benef\"><br>\r\n        Pourcentage : <br>\r\n        <input type=\"text\" name=\"pourcent\"><br>\r\n\r\n        <input type=\"submit\" name=\"Calculer\" value=\"Calculer\">\r\n        </form>\r\n\r\n    <?php\r\n    if (isset($_POST[\"Calculer\"])){\r\n        //récupération des variables\r\n        $nbh = $_POST[\"nbh\"];\r\n        $nbj = $_POST[\"nbj\"];\r\n        $th = $_POST[\"th\"];\r\n        $benef = $_POST[\"benef\"];\r\n        $pourcent = $_POST[\"pourcent\"];\r\n\r\n        //Les calculs\r\n        $salaire = $nbh * $nbj * $th * $benef * $pourcent /100;\r\n        printf(\"<br>Le salaire mensuel est :%.2f euros\", $salaire);\r\n    }\r\n    ?>\r\n\r\n    </center>\r\n</body>\r\n</html>", "1": "<!DOCTYPE html>\r\n<html lang=\"en\">\r\n<head>\r\n    <meta charset=\"UTF-8\">\r\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\r\n    <title>Rectangle</title>\r\n</head>\r\n<body>\r\n    <center>\r\n        <h1> Exercice Rectangle </h1>\r\n\r\n        <form method=\"post\">\r\n        La longeur : <br>\r\n        <input type=\"text\" name=\"lg\"><br>\r\n        La largeur : <br>\r\n        <input type=\"text\" name=\"lr\"><br>\r\n\r\n        <input type=\"submit\" name=\"Calculer\" value=\"Calculer\">\r\n        </form>\r\n\r\n    <?php\r\n    if (isset($_POST[\"Calculer\"])){\r\n        //récupération des variables\r\n        $lg = $_POST[\"lg\"];\r\n        $lr = $_POST[\"lr\"];\r\n\r\n        //Les calculs\r\n        $s = $lg * $lr ;\r\n        $p = 2 * ($lg * $lr) ;\r\n        printf(\"<br>La surface est :%.2f.\", $s);\r\n        printf(\"<br>Le perimètre est :%.2f.\", $p);\r\n    }\r\n    ?>\r\n\r\n    </center>\r\n</body>\r\n</html>", "2": "<!DOCTYPE html>\r\n<html>\r\n<head>\r\n    <meta charset=\"utf-8\">\r\n    <title>Exercice 2 - Prix</title>\r\n</head>\r\n<body>\r\n<center>\r\n    <h1>Exercice 2 : Prix</h1>\r\n\r\n    <form method=\"post\">\r\n        Donner les 10 prix séparés par (;) : <br>\r\n        <input type=\"text\" name=\"tabPrix\"> <br>\r\n        <input type=\"submit\" name=\"Valider\" value=\"Valider\">\r\n    </form>\r\n\r\n    <?php\r\n    if (isset($_POST['Valider'])) {\r\n        $tabprix = explode(\";\", $_POST['tabPrix']);\r\n\r\n        $somme = 0;\r\n        $prixmin = $tabprix[0];\r\n        $prixmax = $tabprix[0];\r\n        for ($i = 0; $i < 10; $i++) {\r\n            if ($tabprix[$i] < $prixmin) {\r\n                $prixmin = $tabprix[$i];\r\n            }\r\n            if ($tabprix[$i] > $prixmax) {\r\n                $prixmax = $tabprix[$i];\r\n            }\r\n            $somme = $somme + $tabprix[$i];\r\n        }\r\n        $moy = $somme / 10;\r\n        $mediane = ($prixmin + $prixmax) / 2;\r\n        printf(\"Le prix min est de : %f <br>\", $prixmin);\r\n        printf(\"Le prix max est de : %f <br>\", $prixmax);\r\n        printf(\"La moyenne des prix est de : %f <br>\", $moy);\r\n        printf(\"La mediane des prix est de : %f <br>\", $mediane);\r\n    }\r\n    ?>\r\n</center>\r\n</body>\r\n</html>", "3": "<!DOCTYPE html>\r\n<html lang=\"en\">\r\n<head>\r\n    <meta charset=\"UTF-8\">\r\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\r\n    <title>pair_impair</title>\r\n</head>\r\n<body>\r\n    <center>\r\n        <h1> pair_impair </h1>\r\n\r\n        <form method=\"post\">\r\n        Donner un nombre entier : <br>\r\n        <input type=\"text\" name=\"nb\"><br>\r\n\r\n        <input type=\"submit\" name=\"Tester\" value=\"Calculer\">\r\n        </form>\r\n    \r\n    <?php\r\n    if (isset($_POST[\"Tester\"])){\r\n        //récupération des variables\r\n        $nb = $_POST[\"nb\"];\r\n\r\n        //Les calculs\r\n        if ($nb % 2 == 0) {\r\n            echo\"Votre nombre pair.\";\r\n        } else {\r\n            echo\"Votre nombre impair.\";\r\n        }\r\n\r\n    }\r\n    ?>\r\n    </center>\r\n    \r\n</body>\r\n</html>", "4": "<!DOCTYPE html>\r\n<html lang=\"en\">\r\n<head>\r\n    <meta charset=\"UTF-8\">\r\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\r\n    <title>Document</title>\r\n<center>\r\n<h1>Occurence</h1>\r\n\r\n</head>\r\n<body>\r\n\r\n<?php\r\n// Exercice 1 : nombre d'occurrences d'une valeur dans un tableau (PHP)\r\n$tab = array(4, 7, 2, 7, 9, 1, 7, 3, 5, 2);\r\n\r\n// afficher le tableau\r\necho \"Tableau : \";\r\nfor ($i = 0; $i < 10; $i++) {\r\n    echo $tab[$i] . \" \";\r\n}\r\n?>\r\n\r\n<form method=\"post\">\r\n    donner la valeur a rechercher : <input type=\"number\" name=\"valeur\" required>\r\n    <input type=\"submit\" value=\"Valider\">\r\n</form>\r\n\r\n<?php\r\nif (isset($_POST['valeur'])) {\r\n    $valeur = $_POST['valeur'];\r\n\r\n    // compter le nombre d'occurences avec une boucle\r\n    $occ = 0;\r\n    for ($i = 0; $i < 10; $i++) {\r\n        if ($tab[$i] == $valeur) {\r\n            $occ++;\r\n        }\r\n    }\r\n\r\n    // afficher le nombre d'occurences\r\n    echo \"Nombre d'occurences de $valeur : $occ\";\r\n}\r\n?>\r\n</body>", "5": "<!DOCTYPE html>\r\n<html lang=\"en\">\r\n<head>\r\n    <meta charset=\"UTF-8\">\r\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\r\n    <title>moyenne</title>\r\n</head>\r\n<body>\r\n    <center>\r\n        <h1>Exercice Moyenne des notes</h1>\r\n\r\n        <form method=\"post\">\r\n        la première notes : <br>\r\n        <input type=\"text\" name=\"n1\"><br>\r\n        la deuxième notes : <br>\r\n        <input type=\"text\" name=\"n2\"><br>\r\n        la troisième notes : <br>\r\n        <input type=\"text\" name=\"n3\"><br>\r\n\r\n        <input type=\"submit\" name=\"Calculer\" value=\"Calculer\">\r\n\r\n        </form>\r\n    <?php\r\n    if (isset($_POST[\"Calculer\"])){\r\n        //récupération des variables\r\n        $n1 = $_POST[\"n1\"];\r\n        $n2 = $_POST[\"n2\"];\r\n        $n3 = $_POST[\"n3\"];\r\n        //Les calculs\r\n        $s = $n1 + $n2 + $n3 ;\r\n        $m = $s / 3 ;\r\n        printf(\"<br><br>La moyenne des notes est :%.2f / 20.\", $m);\r\n    }\r\n    ?>\r\n\r\n    </center>\r\n</body>\r\n</html>", "6": "<!DOCTYPE html>\r\n<html lang=\"en\">\r\n<head>\r\n    <meta charset=\"UTF-8\">\r\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\r\n    <title>Le temps</title>\r\n</head>\r\n<body>\r\n    <center>\r\n        <h1> Exercice Temps </h1>\r\n\r\n        <form method=\"post\">\r\n        Les heure : <br>\r\n        <input type=\"text\" name=\"h\"><br>\r\n        Les minute : <br>\r\n        <input type=\"text\" name=\"m\"><br>\r\n        Les seconde : <br>\r\n        <input type=\"text\" name=\"s\"><br>\r\n\r\n        <input type=\"submit\" name=\"Calculer\" value=\"Calculer\">\r\n        </form>\r\n\r\n    <?php\r\n    if (isset($_POST[\"Calculer\"])){\r\n        //récupération des variables\r\n        $h = $_POST[\"h\"];\r\n        $m = $_POST[\"m\"];\r\n        $s = $_POST[\"s\"];\r\n\r\n        //Les calculs\r\n        $t = $h * 3600 + $m * 60 + $s;\r\n        printf(\"<br>Le temps total est :%.d secondes\", $t);\r\n    }\r\n    ?>\r\n\r\n    </center>\r\n</body>\r\n</html>", "7": "<!DOCTYPE html>\r\n<html lang=\"en\">\r\n<head>\r\n    <meta charset=\"UTF-8\">\r\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\r\n    <title>equation</title>\r\n</head>\r\n<body>\r\n    <center>\r\n        <h1> Exercice Equation Premier degré </h1>\r\n        <form method=\"post\">\r\n\r\n            Premier coeff : <br>\r\n            <input type=\"text\" name=\"a\"><br>\r\n\r\n            Second coeff : <br>\r\n            <input type=\"text\" name=\"b\"><br>\r\n\r\n            <input type=\"submit\" name=\"Resoudre\" value=\"Calculer\">\r\n        </form>\r\n    \r\n    <?php\r\n    if (isset($_POST[\"Resoudre\"])){\r\n        //récupération des variables\r\n        $a = $_POST[\"a\"];\r\n        $b = $_POST[\"b\"];\r\n\r\n        //Les calculs\r\n        if ($a == 0) {\r\n            if($b == 0) {\r\n                echo\"Ens. des solutions est R\";\r\n            } else{\r\n                echo\"Ens. des solutions est vide\";\r\n            }\r\n        } else{\r\n            $x = -$b/ $a;\r\n            printf(\"la solution est : %f\", $x);\r\n        }\r\n    }\r\n    ?>\r\n    </center>\r\n    \r\n</body>\r\n</html>", "8": "<!DOCTYPE html>\r\n<html lang=\"en\">\r\n<head>\r\n    <meta charset=\"UTF-8\">\r\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\r\n    <title>equation2</title>\r\n</head>\r\n<body>\r\n<center>\r\n    <h1>Exercice equation 2</h1>\r\n    <form method=\"post\">\r\n        premier coeff : <br>\r\n        <input type=\"text\" name=\"a\"> <br>\r\n        deuxieme coeff : <br>\r\n        <input type=\"text\" name=\"b\"> <br>\r\n        troisieme coeff : <br>\r\n        <input type=\"text\" name=\"c\"> <br>\r\n    <input type=\"submit\" name=\"resoudre\" value=\"resoudre\">\r\n</form>\r\n \r\n<?php\r\nif (isset($_POST[\"resoudre\"])) {\r\n    $a = $_POST[\"a\"];\r\n    $b = $_POST[\"b\"];\r\n    $c = $_POST[\"c\"];\r\n    if ($a == 0){\r\n        if($b == 0){\r\n            if($c == 0){\r\n                printf(\"ensemble des solutions R\");\r\n            } else {\r\n                printf(\"ensemble des solutions est vide\");\r\n            }\r\n        } else{\r\n            $x= -$c/$b;\r\n            printf(\"solution:%f\",$x);\r\n        }\r\n    } else {\r\n        $d= $b*$b-4*$a*$c;\r\n        if ($d>0){\r\n            $x1 = (-$b-sqrt($d))/2*$a;\r\n            $x2 = (-$b+sqrt($d))/2*$a;\r\n            printf(\"Premiere solution : %f\", $x1);\r\n            printf(\"Deuxieme solution : %f\", $x2);\r\n        } else if($d == 0){\r\n            $x=-$b/2*$a;\r\n            printf(\"solution x:%f\",$x);\r\n        }else{\r\n            printf(\"pas de solution\");\r\n        }\r\n    }\r\n \r\n}\r\n \r\n?>\r\n \r\n</center>\r\n</body>\r\n</html>\r\n ", "9": "#include <stdio.h>\r\n\r\nint main() {\r\n    int nb, mult, res;\r\n\r\n    printf(\"Donner un nombre entier : \");\r\n    scanf(\"%d\", &nb);\r\n\r\n    for (mult = 1; mult <= 10; mult++) {\r\n        res = nb * mult;\r\n        printf(\"%d * %d = %d\\n\", mult, nb, res);\r\n    }\r\n\r\n    return 0;\r\n}\r\n", "10": "#include <stdio.h>\r\n\r\nint main() {\r\n    float tabprix[10];\r\n    float prixmin, prixmax, moy, mediane, somme;\r\n    int i;\r\n\r\n    // saisir et stocker les prix dans le tableau tabprix\r\n    for (i = 0; i < 10; i++) {\r\n        printf(\"Saisir le prix %d : \", i + 1);\r\n        scanf(\"%f\", &tabprix[i]);\r\n    }\r\n\r\n    // on détermine le prix min, max et moyen\r\n    somme = 0;\r\n    prixmin = tabprix[0];\r\n    prixmax = tabprix[0];\r\n    for (i = 0; i < 10; i++) {\r\n        if (tabprix[i] < prixmin) {\r\n            prixmin = tabprix[i];\r\n        }\r\n        if (tabprix[i] > prixmax) {\r\n            prixmax = tabprix[i];\r\n        }\r\n        somme = somme + tabprix[i];\r\n    }\r\n\r\n    // on calcule la mediane et la moyenne\r\n    moy = somme / 10;\r\n    mediane = (prixmin + prixmax) / 2;\r\n\r\n    // on affiche les résultats\r\n    printf(\"Le prix min est de : %.2f\\n\", prixmin);\r\n    printf(\"Le prix max est de : %.2f\\n\", prixmax);\r\n    printf(\"La moyenne des prix est de : %.2f\\n\", moy);\r\n    printf(\"La mediane des prix est de : %.2f\\n\", mediane);\r\n\r\n    return 0;\r\n}\r\n", "11": "#include <stdio.h>\r\n\r\nint main() {\r\n    int nb;\r\n\r\n    printf(\"Donner un nombre : \");\r\n    scanf(\"%d\", &nb);\r\n\r\n    if (nb % 2 == 0) {\r\n        printf(\"C'est un nombre pair\\n\");\r\n    } else {\r\n        printf(\"C'est un nombre impair\\n\");\r\n    }\r\n\r\n    return 0;\r\n}\r\n", "12": "#include <stdio.h>\r\n\r\nint main() {\r\n    int nb;\r\n    nb = 2;\r\n\r\n    while (nb <= 20) {\r\n        printf(\"Nombre pair : %d\\n\", nb);\r\n        nb = nb + 2;\r\n    }\r\n\r\n    return 0;\r\n}\r\n", "13": "#include <stdio.h>\r\n\r\nint main() {\r\n    float n1, n2, n3, s, m;\r\n\r\n    printf(\"Note 1 : \");\r\n    scanf(\"%f\", &n1);\r\n    printf(\"Note 2 : \");\r\n    scanf(\"%f\", &n2);\r\n    printf(\"Note 3 : \");\r\n    scanf(\"%f\", &n3);\r\n\r\n    s = n1 + n2 + n3;\r\n    m = s / 3.0;\r\n\r\n    printf(\"La moyenne est : %.2f\\n\", m);\r\n    return 0;\r\n}\r\n", "14": "#include <stdio.h>\r\n#include <math.h>\r\n \r\nint main() {\r\n    float a, b, c, d, x, x1, x2;\r\n    printf(\"Donner les 3 coefficients : \");\r\n    scanf(\"%f %f %f\", &a, &b, &c);\r\n    if (a == 0){\r\n    \tif(b == 0){\r\n    \t\tif(c == 0){\r\n    \t\t\tprintf(\"ensemble des solutions R\\n\");\r\n\t\t\t} else {\r\n\t\t\t\tprintf(\"ensemble des solutions est vide\\n\");\r\n\t\t\t}\r\n\t\t} else{\r\n\t\t\tx= -c/b;\r\n\t\t\tprintf(\"solution:%f\",x);\r\n\t\t}\r\n\t} else {\r\n\t\td= b*b-4*a*c;\r\n\t\tif (d>0){\r\n\t\t\tx1 = (-b-sqrt(d))/2*a;\r\n\t\t\tx2 = (-b+sqrt(d))/2*a;\r\n\t\t\tprintf(\"Premiere solution : %f\", x1);\r\n            printf(\"Deuxieme solution : %f\", x2);\r\n\t\t} else if(d == 0){\r\n\t\t\tx=-b/2*a;\r\n\t\t\tprintf(\"solution x:%f\",x);\r\n\t\t}else{\r\n\t\t\tprintf(\"pas de solution\\n\");\r\n\t\t}\r\n\t}\r\n\treturn 0;\r\n}\r\n", "15": "#include <stdio.h>\r\n#include <math.h>\r\n\r\nint main() {\r\n    float a, b, c, x, d, x1, x2;\r\n\r\n    printf(\"Donner le premier coeff : \");\r\n    scanf(\"%f\", &a);\r\n    printf(\"Donner le deuxieme coeff : \");\r\n    scanf(\"%f\", &b);\r\n    printf(\"Donner le troisieme coeff : \");\r\n    scanf(\"%f\", &c);\r\n\r\n    if (a == 0) {\r\n        if (b == 0) {\r\n            if (c == 0) {\r\n                printf(\"Ens solution est R\\n\");\r\n            } else {\r\n                printf(\"Ens solution vide\\n\");\r\n            }\r\n        } else {\r\n            x = -c / b;\r\n            printf(\"La solution est : %f\\n\", x);\r\n        }\r\n    } else {\r\n        d = b * b - 4 * a * c;\r\n        if (d > 0) {\r\n            x1 = (-b + sqrt(d)) / (2 * a);\r\n            x2 = (-b - sqrt(d)) / (2 * a);\r\n            printf(\"Premiere solution : %f\\n\", x1);\r\n            printf(\"Deuxieme solution : %f\\n\", x2);\r\n        } else if (d == 0) {\r\n            x = -b / (2 * a);\r\n            printf(\"Solution double : %f\\n\", x);\r\n        } else {\r\n            printf(\"Pas de solution\\n\");\r\n        }\r\n    }\r\n\r\n    return 0;\r\n}\r\n", "16": "#include <stdio.h>\r\nint main (){\r\n    int nb, div;\r\n    printf(\"Donner un nombre entier :\");\r\n    scanf(\"%d\", &nb);\r\n    for (div = 1 ; div <= nb ; div ++){\r\n        if (nb % div ==0){\r\n            printf(\"Diviseur : %d\", div);\r\n        }\r\n    }\r\n    return 0;\r\n}\r\n", "17": "Algo : table\r\nDéclaration\r\n    nb, mult, res : entier\r\nDébut\r\n    Afficher (\"Donner un nombre entier : \")\r\n    Saisir (nb)\r\n    Pour mult allant de 1 à 10 faire\r\n        res <- nb * mult\r\n        Afficher (mult, \" * \", nb, \" = \", res)\r\n    Fin pour\r\nFin table", "18": "Algo : prix\r\nDéclaration\r\n    tabprix : tableau [10] de reel\r\n    prixmin, prixmax, moy, mediane, somme : reel\r\n    i : entier\r\nDébut\r\n    //saisir et stocker les prix dans le tableau tabprix\r\n    pour i allant de 1 à 10 faire\r\n        Afficher (\"Saisir le prix : \")\r\n        Saisir (tabprix[i])\r\n    Fin pour\r\n\r\n    //on détermine le prix min, max et moyen\r\n    somme <- 0\r\n    prixmin <- tabprix[1]\r\n    prixmax <- tabprix[1]\r\n    pour i allant de 1 à 10 faire\r\n        Si tabprix[i] < prixmin\r\n            Alors prixmin <- tabprix[i]\r\n        Finsi\r\n        Si tabprix[i] > prixmax\r\n            Alors prixmax <- tabprix[i]\r\n        Finsi\r\n        somme <- somme + tabprix[i]\r\n    Fin pour\r\n\r\n    //on calcule la mediane et la moyenne\r\n    moy <- somme / 10\r\n    mediane <- (prixmin + prixmax) / 2\r\n\r\n    //on affiche les résultats\r\n    Afficher (\"Le prix min est de : \", prixmin)\r\n    Afficher (\"Le prix max est de : \", prixmax)\r\n    Afficher (\"La moyenne des prix est de : \", moy)\r\n    Afficher (\"La mediane des prix est de : \", mediane)\r\nFin", "19": "Algo : pair_impair\r\nDéclaration\r\n    nb : entier\r\nDébut\r\n    Afficher (\"Donner un nombre : \")\r\n    Saisir (nb)\r\n    Si nb % 2 = 0\r\n        Alors Afficher (\"C'est un nombre pair\")\r\n        Sinon Afficher (\"C'est un nombre impair\")\r\n    Finsi\r\nFin pair_impair", "20": "Algo : occurence\r\nDéclaration\r\n    tab : tableau[10] de entier\r\n    i, valeur, occ : entier\r\nDébut\r\n    //remplir le tableau\r\n    Pour i allant de 1 à 10 faire\r\n        Afficher (\"donner un entier\")\r\n        Saisir (tab[i])\r\n    Fin pour\r\n    //demander la valeur à rechercher\r\n    Afficher (\"donner la valeur à rechercher\")\r\n    Saisir (valeur)\r\n\r\n    //compter le nombre d'occurence avec une boucle\r\n    occ <- 0\r\n    Pour i allant de 1 à 10 faire\r\n        Si tab[i] = valeur\r\n            Alors occ <- occ + 1\r\n        Finsi\r\n    Fin pour\r\n\r\n\r\n    Afficher (\"Nombre d'occurences : \", occ)\r\nFin Occurence", "21": "Algo : moyenne\r\nDéclaration\r\n    n1, n2, n3, s, m : réel\r\nDébut\r\n    Afficher (\"Note 1 : \")\r\n    Saisir (n1)\r\n    Afficher (\"Note 2 : \")\r\n    Saisir (n2)\r\n    Afficher (\"Note 3 : \")\r\n    Saisir (n3)\r\n    s <- n1 + n2 + n3\r\n    m <- s / 3\r\n    Afficher (\"La moyenne est : \", m)\r\nFin moyenne", "22": "Algo : equation1\r\nDéclaration\r\n    a, b, x : réel\r\nDébut\r\n    Afficher (\"Donner le premier coeff : \")\r\n    Saisir (a)\r\n    Afficher (\"Donner le second coeff : \")\r\n    Saisir (b)\r\n    Si a = 0\r\n        Alors Si b = 0\r\n            Alors Afficher (\"Ens. Solution est R\")\r\n            Sinon Afficher (\"Ens. Solution vide\")\r\n        Finsi\r\n        Sinon\r\n            x <- -b / a\r\n            Afficher (\"La solution est : \", x)\r\n    Finsi\r\nFin equation1", "23": "Algo : equation2\r\nDéclaration\r\n    a, b, c, x, d, x1, x2 : réel\r\nDébut\r\n    Afficher (\"Donner le premier coeff : \")\r\n    Saisir (a)\r\n    Afficher (\"Donner le deuxieme coeff : \")\r\n    Saisir (b)\r\n    Afficher (\"Donner le troisieme coeff : \")\r\n    Saisir (c)\r\n    Si a = 0\r\n        Alors Si b = 0\r\n            Alors Si c = 0\r\n                Alors Afficher (\"Ens solution est R\")\r\n                Sinon Afficher (\"Ens solution vide\")\r\n            Fin Si\r\n        Sinon\r\n            x <- -c / b\r\n            Afficher (\"La solution est : \", x)\r\n        Fin Si\r\n    Sinon\r\n        d <- b * b - 4 * a * c\r\n        Si d > 0\r\n            Alors\r\n                x1 <- (-b + sqrt(d)) / (2 * a)\r\n                x2 <- (-b - sqrt(d)) / (2 * a)\r\n                Afficher (\"Premiere solution : \", x1)\r\n                Afficher (\"Deuxieme solution : \", x2)\r\n            Sinon Si d = 0\r\n                Alors\r\n                    x <- -b / (2 * a)\r\n                    Afficher (\"Solution double : \", x)\r\n                Sinon\r\n                    Afficher (\"Pas de solution\")\r\n            Fin Si\r\n        Fin Si\r\n    Fin Si\r\nFin equation2", "24": "Algo : diviseurs\r\nDéclaration\r\n    nb, div : entier\r\nDébut\r\n    Afficher (\"Donner un nombre entier : \")\r\n    Saisir (nb)\r\n    Pour div allant de 1 à nb faire\r\n        Si nb % div = 0\r\n            Alors Afficher (\"Diviseur : \", div)\r\n        Finsi\r\n    Fin pour\r\nFin diviseurs"};
+
+function openCode(idx, cat, title, filePath) {
+  document.getElementById('codeLang').textContent = 'CODE SOURCE · ' + cat.toUpperCase();
+  document.getElementById('codeTitle').textContent = title;
+  document.getElementById('codeFilePath').textContent = filePath;
+  document.getElementById('codeContent').textContent = sourceCodes[String(idx)] || '// Code indisponible';
+  document.getElementById('copyCodeBtn').textContent = 'Copier le code';
+  document.getElementById('codeModal').style.display = 'flex';
+}
+function closeCode() { document.getElementById('codeModal').style.display = 'none'; }
+function copySourceCode() {
+  navigator.clipboard.writeText(document.getElementById('codeContent').textContent).then(() => {
+    const btn = document.getElementById('copyCodeBtn');
+    btn.textContent = 'Copié !';
+    setTimeout(() => btn.textContent = 'Copier le code', 1800);
+  });
+}
+document.getElementById('runnerModal').addEventListener('click', (e) => { if (e.target.id === 'runnerModal') closeRunner(); });
+document.getElementById('codeModal').addEventListener('click', (e) => { if (e.target.id === 'codeModal') closeCode(); });
+
+const filterBtns = document.querySelectorAll('.filter-btn');
+const exoCards = document.querySelectorAll('.exo-card');
+filterBtns.forEach(btn => {
+  btn.addEventListener('click', () => {
+    filterBtns.forEach(b => { b.classList.remove('btn-gold'); b.classList.add('btn-outline'); });
+    btn.classList.add('btn-gold'); btn.classList.remove('btn-outline');
+    const filter = btn.getAttribute('data-filter');
+    exoCards.forEach(card => { card.style.display = (filter === 'all' || card.getAttribute('data-cat') === filter) ? 'block' : 'none'; });
+  });
+});
+
+const exoSchemas = {
+  salaire: [{ name: 'brut', label: 'Salaire brut (€)', type: 'number', val: '2200' }, { name: 'taux', label: 'Taux de charges (%)', type: 'number', val: '22' }],
+  rectangle: [{ name: 'L', label: 'Longueur (L)', type: 'number', val: '10' }, { name: 'l', label: 'Largeur (l)', type: 'number', val: '5' }],
+  prix: [{ name: 'ht', label: 'Prix HT (€)', type: 'number', val: '100' }, { name: 'tva', label: 'TVA (%)', type: 'number', val: '20' }],
+  pair_impair: [{ name: 'n', label: 'Nombre entier', type: 'number', val: '42' }],
+  occurence: [{ name: 'texte', label: 'Texte / phrase', type: 'text', val: 'bonjour dorian' }, { name: 'cible', label: 'Caractère ou mot à compter', type: 'text', val: 'o' }],
+  moyenne: [{ name: 'notes', label: 'Notes séparées par des virgules', type: 'text', val: '14, 16, 12.5, 18' }],
+  temps: [{ name: 'sec', label: 'Nombre de secondes', type: 'number', val: '3665' }],
+  eq1: [{ name: 'a', label: 'Coefficient a', type: 'number', val: '2' }, { name: 'b', label: 'Coefficient b', type: 'number', val: '-6' }],
+  eq2: [{ name: 'a', label: 'Coefficient a', type: 'number', val: '1' }, { name: 'b', label: 'Coefficient b', type: 'number', val: '-3' }, { name: 'c', label: 'Coefficient c', type: 'number', val: '2' }],
+  table: [{ name: 'n', label: 'Table de multiplication de', type: 'number', val: '7' }],
+  nombres_pairs: [{ name: 'max', label: 'Afficher les pairs jusqu’à', type: 'number', val: '20' }],
+  diviseurs: [{ name: 'n', label: 'Entier positif', type: 'number', val: '24' }]
+};
+let currentExo = { id: '', cat: '' };
+function openRunner(id, cat, title) {
+  currentExo = { id, cat };
+  document.getElementById('runnerLang').textContent = 'EXÉCUTION · ' + cat.toUpperCase();
+  document.getElementById('runnerTitle').textContent = title;
+  const container = document.getElementById('runnerInputs');
+  container.innerHTML = '';
+  (exoSchemas[id] || []).forEach(f => {
+    container.innerHTML += `<div class="runner-input-group"><label>${f.label}</label><input type="${f.type}" id="inp_${f.name}" value="${f.val}" step="any"></div>`;
+  });
+  document.getElementById('runnerOutput').textContent = "Cliquez sur « Lancer l'exécution » pour voir le résultat.";
+  document.getElementById('runnerModal').style.display = 'flex';
+}
+function closeRunner() { document.getElementById('runnerModal').style.display = 'none'; }
+function getVal(name) { const el = document.getElementById('inp_' + name); return el ? el.value : ''; }
+function executeExercise() {
+  const { id, cat } = currentExo;
+  let out = `[${cat.toUpperCase()}] Résultat :\n`;
+  if (id === 'salaire') {
+    const brut = parseFloat(getVal('brut')), taux = parseFloat(getVal('taux'));
+    const net = brut * (1 - taux / 100);
+    out += `Salaire brut : ${brut.toFixed(2)} €\nCharges (${taux}%) : ${(brut - net).toFixed(2)} €\nSalaire net : ${net.toFixed(2)} €`;
+  } else if (id === 'rectangle') {
+    const L = parseFloat(getVal('L')), l = parseFloat(getVal('l'));
+    out += `Périmètre : ${2 * (L + l)}\nSurface : ${L * l}`;
+  } else if (id === 'prix') {
+    const ht = parseFloat(getVal('ht')), tva = parseFloat(getVal('tva'));
+    const mTva = ht * (tva / 100);
+    out += `Prix HT : ${ht.toFixed(2)} €\nTVA (${tva}%) : ${mTva.toFixed(2)} €\nPrix TTC : ${(ht + mTva).toFixed(2)} €`;
+  } else if (id === 'pair_impair') {
+    const n = parseInt(getVal('n'), 10);
+    out += `${n} est ${n % 2 === 0 ? 'PAIR' : 'IMPAIR'}.`;
+  } else if (id === 'occurence') {
+    const texte = getVal('texte').toLowerCase(), cible = getVal('cible').toLowerCase();
+    out += !cible ? 'Veuillez saisir un caractère ou mot.' : `"${cible}" apparaît ${texte.split(cible).length - 1} fois.`;
+  } else if (id === 'moyenne') {
+    const nums = getVal('notes').split(',').map(s => parseFloat(s.trim())).filter(x => !isNaN(x));
+    if (!nums.length) out += 'Aucune note valide.';
+    else {
+      const moy = nums.reduce((a, b) => a + b, 0) / nums.length;
+      const mention = moy >= 16 ? 'Très Bien' : moy >= 14 ? 'Bien' : moy >= 12 ? 'Assez Bien' : moy >= 10 ? 'Passable' : 'Ajourné';
+      out += `Notes : ${nums.join(', ')}\nMoyenne : ${moy.toFixed(2)} / 20\nMention : ${mention}`;
+    }
+  } else if (id === 'temps') {
+    let s = parseInt(getVal('sec'), 10);
+    const h = Math.floor(s / 3600); s %= 3600;
+    const m = Math.floor(s / 60); s %= 60;
+    out += `${h} heure(s), ${m} minute(s), ${s} seconde(s).`;
+  } else if (id === 'eq1') {
+    const a = parseFloat(getVal('a')), b = parseFloat(getVal('b'));
+    out += a === 0 ? (b === 0 ? 'Infinité de solutions.' : 'Aucune solution.') : `x = ${(-b / a).toFixed(4)}`;
+  } else if (id === 'eq2') {
+    const a = parseFloat(getVal('a')), b = parseFloat(getVal('b')), c = parseFloat(getVal('c'));
+    if (a === 0) out += 'Ce n’est pas une équation du 2nd degré (a = 0).';
+    else {
+      const delta = b * b - 4 * a * c;
+      out += `Delta = ${delta}\n`;
+      if (delta > 0) out += `2 solutions : x1 = ${((-b - Math.sqrt(delta)) / (2 * a)).toFixed(4)}, x2 = ${((-b + Math.sqrt(delta)) / (2 * a)).toFixed(4)}`;
+      else if (delta === 0) out += `1 solution double : x0 = ${(-b / (2 * a)).toFixed(4)}`;
+      else out += 'Aucune solution réelle.';
+    }
+  } else if (id === 'table') {
+    const n = parseInt(getVal('n'), 10);
+    for (let i = 1; i <= 10; i++) out += `${n} x ${i} = ${n * i}\n`;
+  } else if (id === 'nombres_pairs') {
+    const max = parseInt(getVal('max'), 10);
+    const pairs = [];
+    for (let i = 0; i <= max; i += 2) pairs.push(i);
+    out += pairs.join(', ');
+  } else if (id === 'diviseurs') {
+    const n = parseInt(getVal('n'), 10);
+    const divs = [];
+    for (let i = 1; i <= n; i++) if (n % i === 0) divs.push(i);
+    out += `Diviseurs de ${n} : ${divs.join(', ')}`;
+  }
+  document.getElementById('runnerOutput').textContent = out;
+}
+</script>
+</body>
+</html>
